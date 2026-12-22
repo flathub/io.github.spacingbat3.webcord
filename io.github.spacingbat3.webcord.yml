@@ -22,13 +22,13 @@ modules:
     buildsystem: simple
     sources:
       - type: file
-        url: https://github.com/SpacingBat3/WebCord/releases/download/v4.14.0/WebCord-4.14.0-x64.AppImage
-        sha256: 66dc29174f608a216b04a035ed036d9ec24d06bdd472eca5c5aace747b77311c
+        url: https://github.com/SpacingBat3/WebCord/releases/download/v5.0.3/WebCord-5.0.3-x64.AppImage
+        sha256: 3d12059e5ef7edf2e43cbd94f09a77f92a36cef3299d96967ded204634a1c1cb
         only-arches: [x86_64]
 
       - type: file
-        url: https://github.com/SpacingBat3/WebCord/releases/download/v4.14.0/WebCord-4.14.0-arm64.AppImage
-        sha256: f59918d34027f3e8bcfa2689ea41afca3313cbd860a2e01a0b5c8f5e6b2e7f3c
+        url: https://github.com/SpacingBat3/WebCord/releases/download/v5.0.3/WebCord-5.0.3-arm64.AppImage
+        sha256: b9ca3aa9dccd93b6ed7a8266ba172a60f2403dc207d08e53830d518035f9b8e1
         only-arches: [aarch64]
 
       - type: file
